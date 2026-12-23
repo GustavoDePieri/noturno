@@ -8,6 +8,8 @@ Uma área de trabalho azul-noite para o KDE Plasma 6: barra fina em cima, dock d
 ![Janelas organizadas com Meta+O](screenshots/2-windows.jpg)
 ![Painel, menu de som e lupa da dock](screenshots/3-details.jpg)
 
+Também na loja do KDE: [Noturno](https://store.kde.org/p/2385097) (só o visual, sem os widgets).
+
 ## O que vem
 
 - **Visual:** cores, estilo do Plasma, barra de título, tema do Kvantum, tela de carregamento e papel de parede (3840×2160).

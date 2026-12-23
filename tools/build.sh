@@ -20,7 +20,7 @@ f = d + '/contents/layouts/org.kde.plasma.desktop-layout.js'; s = open(f).read()
 s = s.replace('const launcherIcon = "";', 'const launcherIcon = "/.local/share/plasma/look-and-feel/Noturno/contents/splash/images/moon.svg";')
 assert 'moon.svg' in s; open(f, 'w').write(s)
 f = d + '/metadata.json'; m = json.load(open(f))
-names = ['plasma-themes', 'aurorae', 'wallpaper', 'icons', 'xcursor']
+names = ['plasma-themes', 'window-decorations', 'wallpaper', 'icons', 'xcursor']
 m['X-KPackage-Dependencies'] = [f'kns://{n}.knsrc/api.kde-look.org/{i}' for n, i in zip(names, ids) if i]
 json.dump(m, open(f, 'w'), indent=4, ensure_ascii=False)
 if not all(ids[:3]): print('store/ids.conf is incomplete: do not upload 4-Noturno-global-theme.tar.gz yet')

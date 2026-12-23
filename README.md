@@ -8,6 +8,8 @@ A night-blue desktop for KDE Plasma 6: a slim menu bar on top, a floating glass 
 ![Windows tidied with Meta+O](screenshots/2-windows.jpg)
 ![Dashboard, sound menu and dock zoom](screenshots/3-details.jpg)
 
+Also on the KDE Store: [Noturno](https://store.kde.org/p/2385097) (look only, without the widgets).
+
 ## What is inside
 
 - **Look:** colour scheme, Plasma Style, window decoration, Kvantum theme, splash screen and wallpaper (3840×2160).

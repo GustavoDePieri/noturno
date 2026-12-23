@@ -4,15 +4,15 @@ Same in all four: licence **GPL-3.0** (wallpaper: **CC-BY-SA-4.0**), source link
 If the form asks about AI-assisted content, answer yes.
 
 ## 1. Plasma Style: `1-Noturno-plasma-style.tar.gz`
-Category: Plasma Style / Plasma Themes. Name: **Noturno Plasma Style**
+Category: Plasma Themes (mark the file as Plasma 6). Name: **Noturno Plasma Style**
 > Glass panels on night blue, with a thin light border on floating docks. Part of the Noturno global theme. Based on MacVentura by Vince Liuice (GPL-3.0).
 
 ## 2. Window decoration: `2-Noturno-window-decoration.tar.gz`
-Category: Window Decorations / Aurorae (Plasma 6). Name: **Noturno Window Decoration**
+Category: Plasma 6 Window Decorations (the one System Settings reads on Plasma 6). Name: **Noturno Window Decoration**
 > Rounded night-blue title bar with coloured round buttons. Part of the Noturno global theme. Based on MacVentura by Vince Liuice (GPL-3.0).
 
 ## 3. Wallpaper: `3-Noturno-wallpaper.tar.gz`
-Category: KDE Wallpaper (other). Name: **Noturno Wallpaper**
+Category: Wallpapers KDE Plasma. Name: **Noturno Wallpaper**
 > Crescent moon over a quiet lake. Original artwork, 3840x2160.
 
 ## 4. Global theme: `4-Noturno-global-theme.tar.gz`
