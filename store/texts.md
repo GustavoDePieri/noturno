@@ -1,6 +1,6 @@
 # Texts for store.kde.org
 
-Same in all four: licence **GPL-3.0** (wallpaper: **CC-BY-SA-4.0**), "based on" link `https://github.com/vinceliuice/MacVentura-kde` for 1 and 2.
+Same in all four: licence **GPL-3.0** (wallpaper: **CC-BY-SA-4.0**), source link `https://github.com/GustavoDePieri/noturno`, "based on" link `https://github.com/vinceliuice/MacVentura-kde` for 1 and 2.
 If the form asks about AI-assisted content, answer yes.
 
 ## 1. Plasma Style: `1-Noturno-plasma-style.tar.gz`
@@ -22,7 +22,7 @@ Tags: dark, blue, night, dock, minimal
 >
 > The colours, Plasma Style, window borders, icons and wallpaper are installed together.
 >
-> Want everything in the pictures? The dock zoom, the widgets (clock, dashboard, temperatures, music, sound, connection quality) and the Meta+O shortcut that tidies your windows are in the full version, with an installer and an uninstaller. See the source link.
+> Want everything in the pictures? The dock zoom, the widgets (clock, dashboard, temperatures, music, sound, connection quality) and the Meta+O shortcut that tidies your windows are in the full version, with an installer and an uninstaller. Get it here: https://github.com/GustavoDePieri/noturno
 >
 > Tested on Plasma 6.8, Wayland. English and Brazilian Portuguese.
 >

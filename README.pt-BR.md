@@ -21,7 +21,7 @@ Uma área de trabalho azul-noite para o KDE Plasma 6: barra fina em cima, dock d
 Tudo vai para a sua pasta de usuário. Não precisa de senha de administrador.
 
 ```sh
-git clone <endereço deste repositório> noturno
+git clone https://github.com/GustavoDePieri/noturno
 cd noturno
 ./install.sh            # cores, estilo, ícones, bordas e papel de parede; mantém seus painéis
 ./install.sh --layout   # o mesmo, mais a barra e a dock (troca seus painéis)

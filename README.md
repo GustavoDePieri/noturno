@@ -21,7 +21,7 @@ A night-blue desktop for KDE Plasma 6: a slim menu bar on top, a floating glass 
 Everything goes into your user folder. No root needed.
 
 ```sh
-git clone <address of this repository> noturno
+git clone https://github.com/GustavoDePieri/noturno
 cd noturno
 ./install.sh            # colours, style, icons, borders, wallpaper; keeps your panels
 ./install.sh --layout   # the same, plus the menu bar and dock (replaces your panels)
