@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Noturno contributors" }],
+        "Category": "Multimedia",
+        "Description": "Song that is playing, on the panel; hides when nothing plays",
+        "Description[pt_BR]": "Música que está tocando, na barra; some quando nada toca",
+        "EnabledByDefault": true,
+        "Icon": "media-playback-start",
+        "Id": "noturno.music",
+        "License": "GPL-3.0",
+        "Name": "Noturno Now Playing",
+        "Name[pt_BR]": "Tocando agora Noturno",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [{ "Name": "Noturno contributors" }],
+        "Category": "Plasma Look And Feel",
+        "Description": "Night-blue desktop with a menu bar on top and a floating glass dock that zooms under the mouse",
+        "Description[pt_BR]": "Área de trabalho azul-noite com barra em cima e dock de vidro flutuante com lupa",
+        "EnabledByDefault": true,
+        "Id": "Noturno",
+        "License": "GPL-3.0",
+        "Name": "Noturno",
+        "Version": "1.0.0"
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;Dark;Night;Dock;",
+    "X-Plasma-APIVersion": "2"
+}

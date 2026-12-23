@@ -1,0 +1,32 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: noturno.temps\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: contents/ui/main.qml:23
+msgid "CPU %1"
+msgstr ""
+
+#: contents/ui/main.qml:23
+msgid "GPU %1"
+msgstr ""
+
+#: contents/ui/main.qml:24
+msgid "GPU hot spot: %1"
+msgstr ""
+
+#: contents/ui/main.qml:25
+msgid "GPU memory: %1"
+msgstr ""
+
+#: contents/ui/main.qml:39
+msgid "CPU"
+msgstr ""
+
+#: contents/ui/main.qml:42
+msgid "GPU"
+msgstr ""

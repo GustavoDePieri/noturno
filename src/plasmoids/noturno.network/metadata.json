@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Noturno contributors" }],
+        "Category": "System Information",
+        "Description": "Green, yellow or red bar that shows how good the internet connection is",
+        "Description[pt_BR]": "Barrinha verde, amarela ou vermelha conforme a conexão",
+        "EnabledByDefault": false,
+        "Icon": "network-wired-activated",
+        "Id": "noturno.network",
+        "License": "GPL-3.0",
+        "Name": "Noturno Connection Quality",
+        "Name[pt_BR]": "Qualidade da internet Noturno",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "Hardware"
+}

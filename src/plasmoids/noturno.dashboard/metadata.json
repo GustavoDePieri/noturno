@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Noturno contributors" }],
+        "Category": "System Information",
+        "Description": "CPU, GPU, memory, disk and network on the desktop",
+        "Description[pt_BR]": "CPU, GPU, memória, disco e rede na área de trabalho",
+        "EnabledByDefault": true,
+        "Icon": "utilities-system-monitor",
+        "Id": "noturno.dashboard",
+        "License": "GPL-3.0",
+        "Name": "Noturno Dashboard",
+        "Name[pt_BR]": "Painel Noturno",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

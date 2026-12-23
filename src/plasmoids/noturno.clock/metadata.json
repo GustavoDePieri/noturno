@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Noturno contributors" }],
+        "Category": "Date and Time",
+        "Description": "Large clock and date for the desktop",
+        "Description[pt_BR]": "Relógio grande com a data para a área de trabalho",
+        "EnabledByDefault": true,
+        "Icon": "preferences-system-time",
+        "Id": "noturno.clock",
+        "License": "GPL-3.0",
+        "Name": "Noturno Clock",
+        "Name[pt_BR]": "Relógio Noturno",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

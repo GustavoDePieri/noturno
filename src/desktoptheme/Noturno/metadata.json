@@ -1,0 +1,17 @@
+{
+    "KPlugin": {
+        "Authors": [
+            { "Name": "Noturno contributors" },
+            { "Name": "Vince Liuice", "Email": "vinceliuice@hotmail.com" }
+        ],
+        "Category": "Plasma 6.0 theme",
+        "Description": "Glass panels on a night-blue desktop. Based on MacVentura by Vince Liuice",
+        "Description[pt_BR]": "Painéis de vidro numa área de trabalho azul-noite. Baseado no MacVentura, de Vince Liuice",
+        "EnabledByDefault": true,
+        "Id": "Noturno",
+        "License": "GPL-3.0",
+        "Name": "Noturno",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API": "5.0"
+}

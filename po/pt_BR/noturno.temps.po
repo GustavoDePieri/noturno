@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: contents/ui/main.qml:23
+msgid "CPU %1"
+msgstr "CPU %1"
+
+#: contents/ui/main.qml:23
+msgid "GPU %1"
+msgstr "GPU %1"
+
+#: contents/ui/main.qml:24
+msgid "GPU hot spot: %1"
+msgstr "Ponto mais quente da GPU: %1"
+
+#: contents/ui/main.qml:25
+msgid "GPU memory: %1"
+msgstr "Memória da GPU: %1"
+
+#: contents/ui/main.qml:39
+msgid "CPU"
+msgstr "CPU"
+
+#: contents/ui/main.qml:42
+msgid "GPU"
+msgstr "GPU"

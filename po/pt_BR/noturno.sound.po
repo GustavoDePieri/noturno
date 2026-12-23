@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: contents/ui/main.qml:29
+msgid "Sound is muted"
+msgstr "Som mudo"
+
+#: contents/ui/main.qml:29
+#, javascript-format
+msgid "Volume %1%"
+msgstr "Volume %1%"
+
+#: contents/ui/main.qml:30
+msgid "Scroll: volume  ·  Middle click: mute"
+msgstr "Rodinha: volume  ·  Botão do meio: mudo"
+
+#: contents/ui/main.qml:78
+msgid "Sound plays on"
+msgstr "Som sai em"
+
+#: contents/ui/main.qml:86
+msgid "No microphone"
+msgstr "Nenhum microfone"
+
+#: contents/ui/main.qml:88
+msgid "Close"
+msgstr "Fechar"
+
+#: contents/ui/main.qml:88
+msgctxt "choose another microphone"
+msgid "Change"
+msgstr "Trocar"
+
+#: contents/ui/main.qml:98
+msgid "Apps playing sound"
+msgstr "Programas tocando"
+
+#: contents/ui/main.qml:120
+msgid "More options"
+msgstr "Mais opções"
+
+#: contents/ui/VolumeRow.qml:21
+msgid "Unmute"
+msgstr "Ligar o som"
+
+#: contents/ui/VolumeRow.qml:21
+msgid "Mute"
+msgstr "Deixar mudo"
+
+#: contents/ui/VolumeRow.qml:39
+msgctxt "the volume is muted"
+msgid "muted"
+msgstr "mudo"

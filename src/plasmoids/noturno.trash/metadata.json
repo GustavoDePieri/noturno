@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Noturno contributors" }],
+        "Category": "File System",
+        "Description": "Trash for the dock. Also makes the icons of its panel grow under the mouse",
+        "Description[pt_BR]": "Lixeira para a dock. Também faz os ícones do painel crescerem perto do mouse",
+        "EnabledByDefault": true,
+        "Icon": "user-trash",
+        "Id": "noturno.trash",
+        "License": "GPL-3.0",
+        "Name": "Noturno Trash and Dock Zoom",
+        "Name[pt_BR]": "Lixeira e lupa Noturno",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

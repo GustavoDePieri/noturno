@@ -1,0 +1,59 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: noturno.sound\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: contents/ui/main.qml:29
+msgid "Sound is muted"
+msgstr ""
+
+#: contents/ui/main.qml:29
+#, javascript-format
+msgid "Volume %1%"
+msgstr ""
+
+#: contents/ui/main.qml:30
+msgid "Scroll: volume  ·  Middle click: mute"
+msgstr ""
+
+#: contents/ui/main.qml:78
+msgid "Sound plays on"
+msgstr ""
+
+#: contents/ui/main.qml:86
+msgid "No microphone"
+msgstr ""
+
+#: contents/ui/main.qml:88
+msgid "Close"
+msgstr ""
+
+#: contents/ui/main.qml:88
+msgctxt "choose another microphone"
+msgid "Change"
+msgstr ""
+
+#: contents/ui/main.qml:98
+msgid "Apps playing sound"
+msgstr ""
+
+#: contents/ui/main.qml:120
+msgid "More options"
+msgstr ""
+
+#: contents/ui/VolumeRow.qml:21
+msgid "Unmute"
+msgstr ""
+
+#: contents/ui/VolumeRow.qml:21
+msgid "Mute"
+msgstr ""
+
+#: contents/ui/VolumeRow.qml:39
+msgctxt "the volume is muted"
+msgid "muted"
+msgstr ""

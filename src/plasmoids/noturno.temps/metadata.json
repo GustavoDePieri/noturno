@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Noturno contributors" }],
+        "Category": "System Information",
+        "Description": "CPU and GPU temperature on the panel",
+        "Description[pt_BR]": "Temperatura da CPU e da GPU na barra",
+        "EnabledByDefault": true,
+        "Icon": "temperature-normal",
+        "Id": "noturno.temps",
+        "License": "GPL-3.0",
+        "Name": "Noturno Temperatures",
+        "Name[pt_BR]": "Temperaturas Noturno",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Noturno contributors" }],
+        "Category": "Multimedia",
+        "Description": "Simple volume menu: output, microphone and apps",
+        "Description[pt_BR]": "Menu de volume simples: saída, microfone e programas",
+        "EnabledByDefault": false,
+        "Icon": "audio-volume-high",
+        "Id": "noturno.sound",
+        "License": "GPL-3.0",
+        "Name": "Noturno Sound",
+        "Name[pt_BR]": "Som Noturno",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "Hardware"
+}

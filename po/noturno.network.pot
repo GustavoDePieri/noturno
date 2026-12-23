@@ -1,0 +1,41 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: noturno.network\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: contents/ui/main.qml:20
+msgid "Good connection"
+msgstr ""
+
+#: contents/ui/main.qml:20
+msgid "Fair connection"
+msgstr ""
+
+#: contents/ui/main.qml:21
+msgid "Poor connection"
+msgstr ""
+
+#: contents/ui/main.qml:21
+msgid "No internet"
+msgstr ""
+
+#: contents/ui/main.qml:21
+msgid "Measuring the connection…"
+msgstr ""
+
+#: contents/ui/main.qml:22
+msgid "Nothing on the internet answered"
+msgstr ""
+
+#: contents/ui/main.qml:23
+msgctxt "response time and lost packets"
+msgid "%1 ms response · %2% lost"
+msgstr ""
+
+#: contents/ui/main.qml:119
+msgid "Network settings"
+msgstr ""

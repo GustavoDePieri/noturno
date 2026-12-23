@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [{ "Name": "Noturno contributors" }],
+        "Description": "Meta+O tidies the windows of the screen under the mouse, with a gap and without touching the floating dock",
+        "Description[pt_BR]": "Meta+O arruma as janelas do monitor onde está o mouse, com folga e sem encostar na dock flutuante",
+        "EnabledByDefault": false,
+        "Icon": "view-grid",
+        "Id": "noturno-tidy",
+        "License": "GPL-3.0",
+        "Name": "Noturno Tidy Windows",
+        "Name[pt_BR]": "Organizar janelas Noturno",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

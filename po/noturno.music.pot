@@ -1,0 +1,12 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: noturno.music\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: contents/ui/main.qml:25
+msgid "Click: play or pause  ·  Middle click: next"
+msgstr ""
